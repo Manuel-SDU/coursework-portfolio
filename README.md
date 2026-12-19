@@ -1,6 +1,6 @@
 # Engineering Coursework Portfolio
 
-Selected coursework by **Bob Qi**, a Software Engineering undergraduate at **Shandong University (Class of 2029)** and an exchange student at **UC Berkeley**.
+Selected coursework by **Chenze Qi**, a Software Engineering undergraduate at **Shandong University (Class of 2029)** and an exchange student at **UC Berkeley**.
 
 This portfolio introduces my coursework across data structures, data analysis, database systems, and computer architecture.
 
