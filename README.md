@@ -8,11 +8,47 @@ This portfolio introduces my coursework across data structures, data analysis, d
 
 | Project | Course | Main technologies | Engineering focus |
 | --- | --- | --- | --- |
-| Deque implementations | CS61B | Java | Data structure APIs, generics, testing |
-| NGram word-frequency explorer | CS61B | Java | Data parsing, maps, time series |
-| Percolation simulation | CS61B | Java | Connectivity modeling, simulation, statistics |
+| [World explorer](#world-explorer) | CS61B · Proj 5 | Java | Team project, procedural generation, BFS, line of sight |
+| [WordNet search](#wordnet-search) | CS61B · Proj 4C/4D | Java | Graph traversal, intersections, frequency ranking |
+| [Particle simulator](#particle-simulator) | CS61B · Proj 0 | Java | Local rules and grid updates |
+| [Map benchmarks](#map-benchmarks) | CS61B · HW 05/07 | Java | BSTs, hashing, timing experiments |
+| Deque implementations | CS61B · Proj 1/2 | Java | Data structure APIs, generics, testing |
+| NGram word-frequency explorer | CS61B · Proj 4A | Java | Data parsing, maps, time series |
+| Percolation simulation | CS61B · Proj 3 | Java | Connectivity modeling, simulation, statistics |
 | RookieDB | CS186 | Java, SQL, Maven | Indexing, query processing, transaction concurrency |
 | Computer architecture projects | CS61C | C, RISC-V, Logisim | Low-level programming and CPU organization |
+
+## World explorer
+
+**CS61B · Proj 5 · Java**
+
+Our team built a tile world from a seed. Click a destination to walk there, explore with limited visibility, then save and resume.
+
+We connected rooms with corridors and used breadth-first search to route the player around walls. A nearby tile can still be hidden if a wall blocks the view. The interface supports English, Chinese and Spanish.
+
+## WordNet search
+
+**CS61B · Proj 4C/4D · Java**
+
+Find more specific terms shared by several words, then rank them by usage over a chosen period.
+
+The query combines two kinds of data. A directed graph identifies candidate words and historical NGram counts determine which candidates make the top k. Changing the years can change the ranking even when the graph stays fixed.
+
+## Particle simulator
+
+**CS61B · Proj 0 · Java**
+
+Watch sand fall, water flow, plants grow and fire spread as particles react to neighboring cells.
+
+The project links individual particle behavior to a grid simulation. A barrier changes where a particle can move, while a limited lifespan changes how long it remains active.
+
+## Map benchmarks
+
+**CS61B · HW 05/07 · Java**
+
+I implemented a binary search tree map and a hash map, then timed operations on both.
+
+The experiments connect timing measurements to the structure behind a common API. Tree shape affects the length of a search path, while key distribution affects how many entries share a hash bucket.
 
 ## Deque implementations
 
