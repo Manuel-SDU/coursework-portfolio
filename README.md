@@ -1,6 +1,6 @@
 # Engineering Coursework Portfolio
 
-Selected coursework by **Chenze Qi**, a Software Engineering undergraduate at **Shandong University (Class of 2029)** and an exchange student at **UC Berkeley**.
+Selected coursework by **Bob Qi**, a Software Engineering undergraduate at **Shandong University (Class of 2029)** and an exchange student at **UC Berkeley**.
 
 This portfolio introduces my coursework across data structures, data analysis, database systems, and computer architecture.
 
@@ -19,6 +19,10 @@ This portfolio introduces my coursework across data structures, data analysis, d
 | Computer architecture projects | CS61C | C, RISC-V, Logisim | Low-level programming and CPU organization |
 
 ## World explorer
+
+[Play Starlit Ruins in your browser →](https://manuel-sdu.github.io/#explore)
+
+This independent JavaScript adaptation adds a crystal hunt and a portal. The original team project and its Java source remain private.
 
 **CS61B · Proj 5 · Java**
 
@@ -82,8 +86,6 @@ The experiments connect timing measurements to the structure behind a common API
 
 **Technical focus:** Understanding how storage, query execution, and concurrency control fit together in a database codebase, using the course-provided engine and test infrastructure.
 
-**Status:** Ongoing coursework.
-
 ## Computer architecture
 
 **Context:** CS61C coursework connecting C programming, RISC-V assembly, and digital logic.
@@ -91,8 +93,6 @@ The experiments connect timing measurements to the structure behind a common API
 **Coursework areas:** Memory and pointers, assembly-level execution, and processor datapath and control, including the CS61CPU project.
 
 **Technical focus:** Connecting software behavior to the hardware that executes it, and developing a foundation for reasoning about low-level correctness.
-
-**Status:** Ongoing coursework; individual components may be at different stages.
 
 ## Source availability and attribution
 
